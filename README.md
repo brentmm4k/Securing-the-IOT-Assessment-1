@@ -36,8 +36,8 @@ python deeplearning.py      # Ex 7 (deep learning), about 10 min on CPU
 |---|---|
 | `machinelearning.py` | Exercises 5 and 6: Random Forest |
 | `deeplearning.py` | Exercise 7: CNN and RNN (LSTM), plus the comparison with the Random Forest |
-| `normalised_data/PublicMotionSenseDataset.zip` | MotionSense, cleaned and normalised (Exercise 4). Column `split` marks train/test subjects. |
-| `normalised_data/GroupPrivateDataset.zip` | Our Sensor Logger data, cleaned, anonymised and normalised (Exercise 4) |
+| `normalized_data/PublicMotionSenseDataset.zip` | MotionSense, cleaned and normalised (Exercise 4). Column `split` marks train/test subjects. |
+| `normalized_data/GroupPrivateDataset.zip` | Our Sensor Logger data, cleaned, anonymised and normalised (Exercise 4) |
 | `raw_data/public_data.zip`, `raw_data/private_data.zip` | The original raw data, before cleaning and normalisation. In `private_data`, each member has a folder of recordings named `<Activity>_<Name>-<date>_<time>`. |
 | `results/` | Created by the scripts: confusion matrices, trained models, `rf_results.json`, `dl_results.json`, training curves, `model_comparison.png` |
 
@@ -67,7 +67,7 @@ Each member recorded about one minute of each activity while holding their phone
 
 ## Exercise 4: Clean-up and normalisation
 
-This was done once, as a data-preparation step, and the results are saved in `normalised_data/`. The two model scripts start from these files. The z-score means and standard deviations are written at the top of both scripts. They are needed only to convert back to physical units, for the orientation-free features and the rotation augmentation.
+This was done once, as a data-preparation step, and the results are saved in `normalized_data/`. The two model scripts start from these files. The z-score means and standard deviations are written at the top of both scripts. They are needed only to convert back to physical units, for the orientation-free features and the rotation augmentation.
 
 | Step | What we did and why |
 |---|---|

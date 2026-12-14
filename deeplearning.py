@@ -1,7 +1,7 @@
 """
 Exercise 7 - Deep Learning for Human Activity Recognition: 1D-CNN and RNN (LSTM)
 
-Same normalised data and same split as machinelearning.py (normalised_data/ folder):
+Same normalised data and same split as machinelearning.py (normalized_data/ folder):
 train on 19 MotionSense subjects, test on 5 unseen subjects, then on our own group data.
 Unlike the Random Forest, the networks learn directly from the raw windows (128 time steps x 9 channels).
 
@@ -37,7 +37,7 @@ from tensorflow.keras import layers
 # 1. Settings
 # ---------------------------------------------------------------------------
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-DATA_DIR = os.path.join(SCRIPT_DIR, "normalised_data")
+DATA_DIR = os.path.join(SCRIPT_DIR, "normalized_data")
 OUT_DIR = os.path.join(SCRIPT_DIR, "results")
 os.makedirs(OUT_DIR, exist_ok=True)
 

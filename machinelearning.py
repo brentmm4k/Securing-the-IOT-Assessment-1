@@ -2,7 +2,7 @@
 Exercises 5 & 6 - Simple ML model for Human Activity Recognition (HAR)
 Model: Random Forest on hand-crafted features from sliding windows
 
-Data (already cleaned and normalised - see README, Exercise 4), in the folder normalised_data/:
+Data (already cleaned and normalised - see README, Exercise 4), in the folder normalized_data/:
   PublicMotionSenseDataset.zip  MotionSense public dataset (24 subjects, column "split" = train/test),
                                 a zipped CSV read directly by pandas - no need to unzip
   GroupPrivateDataset.zip       our own Sensor Logger recordings (members M1-M4, phones held in the hand)
@@ -33,7 +33,7 @@ from sklearn.model_selection import GroupKFold, cross_val_score
 # 1. Settings
 # ---------------------------------------------------------------------------
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-DATA_DIR = os.path.join(SCRIPT_DIR, "normalised_data")
+DATA_DIR = os.path.join(SCRIPT_DIR, "normalized_data")
 OUT_DIR = os.path.join(SCRIPT_DIR, "results")
 os.makedirs(OUT_DIR, exist_ok=True)
 
