@@ -129,7 +129,7 @@ These networks take the raw normalised windows (128 × 9) as input, with no hand
 | CNN_1D | 0.973 | 0.958 | 0.446 | 0.368 | 0.536 | 0.291 | 0.458 | 0.500 |
 | RNN_LSTM | 0.915 | 0.881 | 0.297 | 0.297 | 0.479 | 0.056 | 0.382 | 0.271 |
 | CNN_1D_rotation_aug | **0.974** | **0.961** | 0.591 | 0.569 | 0.592 | 0.535 | 0.703 | 0.533 |
-| Random Forest + group data (leave-one-member-out) | – | – | **0.648** | **0.645** | 0.678 | 0.601 | 0.759 | 0.552 |
+| Random Forest + group data | – | – | **0.648** | **0.645** | 0.678 | 0.601 | 0.759 | 0.552 |
 
 ![comparison](results/model_comparison.png)
 
