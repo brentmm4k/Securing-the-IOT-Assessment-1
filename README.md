@@ -1,6 +1,6 @@
 # Securing the IoT: Human Activity Recognition from smartphone sensors
 
-Group Exercises 1 to 7 of Assessment S1 (IoT Portfolio). Exercise 8, the presentation, is not covered here.
+Group Exercises 1 to 7 of Assessment S1 (IoT Portfolio). Exercise 8: <https://canva.link/o42y95htozw3eax>. Kaggle Notebook: <https://www.kaggle.com/code/johnsmithjs/assessment-1-securing-the-iot>.
 
 | | |
 |---|---|
