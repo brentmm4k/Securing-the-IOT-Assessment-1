@@ -1,0 +1,2 @@
+version,device name,recording epoch time,recording time,recording timezone,platform,appVersion,device id,sensors,sampleRateMs,standardisation,platform version
+3,iPhone 16 Pro Max,1797165702390,2026-12-13_12-41-42,Asia/Dubai,ios,1.71.1,438768fe-a629-46fe-997b-f772ddac9337,Accelerometer|Gravity|Gyroscope|Orientation|Activity|Annotation|GyroscopeUncalibrated|AccelerometerUncalibrated,10|10|10|10|0||10|10,false,27.0.1

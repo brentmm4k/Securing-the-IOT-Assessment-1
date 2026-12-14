@@ -1,0 +1,2 @@
+version,device name,recording epoch time,recording time,recording timezone,platform,appVersion,device id,sensors,sampleRateMs,standardisation,platform version
+3,SM-A556E,1797160052843,2026-12-13_11-07-32,Asia/Dubai,android,1.70,8745d217-5937-4fee-87be-a08e02822702,Accelerometer|Gravity|Gyroscope|Orientation|Activity|Annotation|TotalAcceleration|GyroscopeUncalibrated|AccelerometerUncalibrated,10|10|10|10|0||10|10|10,false,34
