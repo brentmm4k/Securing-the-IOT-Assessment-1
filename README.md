@@ -36,10 +36,12 @@ python deeplearning.py      # Ex 7 (deep learning), about 10 min on CPU
 |---|---|
 | `machinelearning.py` | Exercises 5 and 6: Random Forest |
 | `deeplearning.py` | Exercise 7: CNN and RNN (LSTM), plus the comparison with the Random Forest |
-| `normalised_data/PublicMotionSenseDataset.csv` | MotionSense, cleaned and normalised (Exercise 4). Column `split` marks train/test subjects. |
-| `normalised_data/GroupPrivateDataset.csv` | Our Sensor Logger data, cleaned, anonymised and normalised (Exercise 4) |
+| `normalised_data/PublicMotionSenseDataset.zip` | MotionSense, cleaned and normalised (Exercise 4). Column `split` marks train/test subjects. |
+| `normalised_data/GroupPrivateDataset.zip` | Our Sensor Logger data, cleaned, anonymised and normalised (Exercise 4) |
 | `public_data/`, `private_data/` | The original raw data |
 | `results/` | Created by the scripts: confusion matrices, trained models, `rf_results.json`, `dl_results.json`, training curves, `model_comparison.png` |
+
+Each zip holds one CSV of the same name. The public CSV is 137 MB, so it's zipped (38 MB) to fit GitHub's 100 MB file limit, and the group CSV is zipped the same way for consistency. The scripts read the zips directly, so there's no need to unzip them.
 
 Both scripts read the already-normalised data, so no preprocessing code needs to be run.
 
