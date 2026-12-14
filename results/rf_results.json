@@ -1,0 +1,30 @@
+{
+  "cross_validation": {
+    "accuracy": 0.9238,
+    "std": 0.0209
+  },
+  "public_test": {
+    "accuracy": 0.8953,
+    "macro_f1": 0.8616
+  },
+  "group_data": {
+    "accuracy": 0.526,
+    "macro_f1": 0.4991,
+    "per_member": {
+      "M1": 0.6351,
+      "M2": 0.3709,
+      "M3": 0.4953,
+      "M4": 0.6048
+    }
+  },
+  "group_data_leave_one_member_out": {
+    "accuracy": 0.6478,
+    "macro_f1": 0.6454,
+    "per_member": {
+      "M1": 0.6777,
+      "M2": 0.6009,
+      "M3": 0.7594,
+      "M4": 0.5524
+    }
+  }
+}
