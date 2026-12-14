@@ -156,8 +156,8 @@ def report(model_name, data_name, y_true, y_pred, person=None):
 # 5. Train + evaluate
 # ---------------------------------------------------------------------------
 def main():
-    public = pd.read_csv(os.path.join(DATA_DIR, "PublicMotionSenseDataset.zip"))  # zipped CSV (GitHub 100 MB limit)
-    group = pd.read_csv(os.path.join(DATA_DIR, "GroupPrivateDataset.zip"))     # zipped CSV
+    public = pd.read_csv(os.path.join(DATA_DIR, "public_data_normalized.zip"))  # zipped CSV (GitHub 100 MB limit)
+    group = pd.read_csv(os.path.join(DATA_DIR, "private_data_normalized.zip"))     # zipped CSV
     X_all, y_all, p_all = load_windows(public[public.split == "train"])
     X_test, y_test, _ = load_windows(public[public.split == "test"])
     X_group, y_group, p_group = load_windows(group)

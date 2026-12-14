@@ -36,12 +36,12 @@ python deeplearning.py      # Ex 7 (deep learning), about 10 min on CPU
 |---|---|
 | `machinelearning.py` | Exercises 5 and 6: Random Forest |
 | `deeplearning.py` | Exercise 7: CNN and RNN (LSTM), plus the comparison with the Random Forest |
-| `normalized_data/PublicMotionSenseDataset.zip` | MotionSense, cleaned and normalised (Exercise 4). Column `split` marks train/test subjects. |
-| `normalized_data/GroupPrivateDataset.zip` | Our Sensor Logger data, cleaned, anonymised and normalised (Exercise 4) |
+| `normalized_data/public_data_normalized.zip` | MotionSense, cleaned and normalised (Exercise 4). Column `split` marks train/test subjects. |
+| `normalized_data/private_data_normalized.zip` | Our Sensor Logger data, cleaned, anonymised and normalised (Exercise 4) |
 | `raw_data/public_data.zip`, `raw_data/private_data.zip` | The original raw data, before cleaning and normalisation. In `private_data`, each member has a folder of recordings named `<Activity>_<Name>-<date>_<time>`. |
 | `results/` | Created by the scripts: confusion matrices, trained models, `rf_results.json`, `dl_results.json`, training curves, `model_comparison.png` |
 
-Each zip holds one CSV of the same name. The public CSV is 137 MB, so it's zipped (38 MB) to fit GitHub's 100 MB file limit, and the group CSV is zipped the same way for consistency. The scripts read the zips directly, so there's no need to unzip them.
+Each zip holds one CSV (`PublicMotionSenseDataset.csv` and `GroupPrivateDataset.csv`). The public CSV is 137 MB, so it's zipped (38 MB) to fit GitHub's 100 MB file limit, and the group CSV is zipped the same way for consistency. The scripts read the zips directly, so there's no need to unzip them.
 
 Both scripts read the already-normalised data, so no preprocessing code needs to be run.
 
@@ -152,7 +152,7 @@ These networks take the raw normalised windows (128 × 9) as input, with no hand
 
 ### Security and privacy relevance (for Exercise 8)
 
-From roughly 4 minutes of anonymous motion data per person, with no GPS and no names, a model trained only on strangers' public data identifies what someone is doing with 53–59% accuracy. With a little labelled data from other people's hand-held phones, that rises to 65%. Stationary versus moving, and jogging, are detected reliably either way. Any app with motion-sensor permission can do this, and on both iOS and Android that permission needs no runtime prompt. The phone OS was also already labelling our activities on its own (`Activity.csv`).
+From about 5 minutes of anonymous motion data per person, with no GPS and no names, a model trained only on strangers' public data identifies what someone is doing with 53–59% accuracy. With a little labelled data from other people's hand-held phones, that rises to 65%. Stationary versus moving, and jogging, are detected reliably either way. Any app with motion-sensor permission can do this, and on both iOS and Android that permission needs no runtime prompt. The phone OS was also already labelling our activities on its own (`Activity.csv`).
 
 ---
 

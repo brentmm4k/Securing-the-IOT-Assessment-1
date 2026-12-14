@@ -3,9 +3,9 @@ Exercises 5 & 6 - Simple ML model for Human Activity Recognition (HAR)
 Model: Random Forest on hand-crafted features from sliding windows
 
 Data (already cleaned and normalised - see README, Exercise 4), in the folder normalized_data/:
-  PublicMotionSenseDataset.zip  MotionSense public dataset (24 subjects, column "split" = train/test),
+  public_data_normalized.zip    MotionSense public dataset (24 subjects, column "split" = train/test),
                                 a zipped CSV read directly by pandas - no need to unzip
-  GroupPrivateDataset.zip       our own Sensor Logger recordings (members M1-M4, phones held in the hand)
+  private_data_normalized.zip   our own Sensor Logger recordings (members M1-M4, phones held in the hand)
 
 Activities: downstairs, upstairs, walking, jogging, Stationary (sitting / standing / laying)
 
@@ -130,8 +130,8 @@ def new_forest():
 # 5. Train + evaluate
 # ---------------------------------------------------------------------------
 def main():
-    public = pd.read_csv(os.path.join(DATA_DIR, "PublicMotionSenseDataset.zip"))  # zipped CSV (GitHub 100 MB limit)
-    group = pd.read_csv(os.path.join(DATA_DIR, "GroupPrivateDataset.zip"))     # zipped CSV
+    public = pd.read_csv(os.path.join(DATA_DIR, "public_data_normalized.zip"))  # zipped CSV (GitHub 100 MB limit)
+    group = pd.read_csv(os.path.join(DATA_DIR, "private_data_normalized.zip"))     # zipped CSV
 
     # Subject-wise split: subjects 3, 8, 13, 18, 23 never appear in training
     Xw_tr, y_tr, p_tr = load_windows(public[public.split == "train"])
