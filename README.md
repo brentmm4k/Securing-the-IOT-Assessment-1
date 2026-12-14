@@ -4,9 +4,9 @@ Group Exercises 1 to 7 of Assessment S1 (IoT Portfolio). Exercise 8, the present
 
 | | |
 |---|---|
-| **Public dataset** | MotionSense, `public_data/` (24 subjects, iPhone 6s in front trouser pocket, 50 Hz). <https://github.com/mmalekzadeh/motion-sense> |
+| **Public dataset** | MotionSense, `raw_data/public_data.zip` (24 subjects, iPhone 6s in front trouser pocket, 50 Hz). <https://github.com/mmalekzadeh/motion-sense> |
 | **App** | Sensor Logger (iOS and Android), CSV export |
-| **Group data** | 4 members (M1 to M4), 5 activities, about 60 s each, 20 recordings in total (`private_data/`). All members held their phone in the hand. |
+| **Group data** | 4 members (M1 to M4), 5 activities, about 60 s each, 20 recordings in total (`raw_data/private_data.zip`). All members held their phone in the hand. |
 | **Activities** | walking, jogging, walking upstairs, walking downstairs, laying down |
 
 ---
@@ -38,7 +38,7 @@ python deeplearning.py      # Ex 7 (deep learning), about 10 min on CPU
 | `deeplearning.py` | Exercise 7: CNN and RNN (LSTM), plus the comparison with the Random Forest |
 | `normalised_data/PublicMotionSenseDataset.zip` | MotionSense, cleaned and normalised (Exercise 4). Column `split` marks train/test subjects. |
 | `normalised_data/GroupPrivateDataset.zip` | Our Sensor Logger data, cleaned, anonymised and normalised (Exercise 4) |
-| `public_data/`, `private_data/` | The original raw data |
+| `raw_data/public_data.zip`, `raw_data/private_data.zip` | The original raw data, before cleaning and normalisation. In `private_data`, each member has a folder of recordings named `<Activity>_<Name>-<date>_<time>`. |
 | `results/` | Created by the scripts: confusion matrices, trained models, `rf_results.json`, `dl_results.json`, training curves, `model_comparison.png` |
 
 Each zip holds one CSV of the same name. The public CSV is 137 MB, so it's zipped (38 MB) to fit GitHub's 100 MB file limit, and the group CSV is zipped the same way for consistency. The scripts read the zips directly, so there's no need to unzip them.
