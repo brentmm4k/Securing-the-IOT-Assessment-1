@@ -1,0 +1,2 @@
+version,device name,recording epoch time,recording time,recording timezone,platform,appVersion,device id,sensors,sampleRateMs,standardisation,platform version
+3,iPhone 14 Pro Max,1797164030811,2026-12-13_12-13-50,Asia/Dubai,ios,1.71.1,8179d18f-f572-4491-8ff4-700c1f133a58,Accelerometer|Gravity|Gyroscope|Orientation|Activity|Annotation|GyroscopeUncalibrated|AccelerometerUncalibrated,10|10|10|10|0||10|10,false,27.2.1
